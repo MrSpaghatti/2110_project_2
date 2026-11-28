@@ -603,3 +603,14 @@ graph's vector storage are both freed on the normal path.
     ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
 
 Result: PASS -- no leaks, no invalid reads or writes.
+
+-------------------------------------------------------------------
+CELL RE-RUN NOTE (2026-11-28)
+Matthew Ojeh Jr. reports that the Final trunk was rebuilt and options 13-15
+were re-run on a UNT CSE CELL machine after the tree-final merge, and that the
+run was clean. The line he reported from that terminal was:
+
+  Result: PASS -- no leaks, no invalid reads or writes.
+
+This note records that user-reported verification. The full command transcript
+was not pasted into this log, so the earlier CELL section above is unchanged.
