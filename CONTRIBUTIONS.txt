@@ -70,8 +70,15 @@ Work completed:
     (exit 0, no warnings) and re-ran postorder, level-order and statistics on the
     sample, root-only, empty and after-insertion cases.
   - Pushed the Final tree work on MatthewOjehJr/tree-final and merged it to main
-    at 54c06a6; the CELL transcript in test_results.txt predates these three
-    methods, so a fresh CELL run is still required before submission.
+    at 54c06a6; the CELL re-run on 2026-11-28 is recorded at the end of
+    test_results.txt.
+Final reflection:
+  - unique_ptr children with parent pointers kept ownership clear and made
+    insertion, printing and statistics safe without manual cleanup.
+  - A queue made level-order obviously breadth-first, and the empty and
+    root-only fixtures caught the N/A and height-zero cases early.
+  - Capturing real output and re-running after each merge kept the test log
+    honest, especially when the menu numbering changed.
 
 BUILD UNBLOCK NOTE
 Member C briefly filled the declarations in include/CampusGraph.h and
