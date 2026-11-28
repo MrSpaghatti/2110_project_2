@@ -86,6 +86,16 @@ loading, hash/search, graph/BFS, and tree/menu, plus the Final rows for name
 and category search, shortest path, postorder/level-order, tree statistics,
 the category report, the connectivity report, and the error-handling cases.
 
+DEPARTMENT TREE NOTES (MATTHEW OJEH JR.)
+The tree module's Final additions live in include/DepartmentTree.h and
+src/DepartmentTree.cpp: postorder traversal (children before parent, flat
+sequence), level-order traversal driven by std::queue, and statistics that
+report total departments, leaf departments, and height with the root at depth
+0. Menu options 13, 14 and 15 call these methods directly. The fixtures are
+testdata/tree/ (sample, root-only, empty, duplicate-name, unknown-parent) and
+the results are rows F18-F20 in test_results.txt. A CELL re-run after this
+merge is noted at the end of that file.
+
 CELL CHECK
 Verified on UNT CSE CELL with g++ 11.4.0 (Ubuntu 22.04): the Milestone 1
 package was built and run on cell01-cse, and the Final trunk was built and run
